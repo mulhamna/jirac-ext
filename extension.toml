@@ -1,4 +1,4 @@
-id = "jira"
+id = "jirac"
 name = "Jira"
 version = "0.1.0"
 schema_version = 1
@@ -6,5 +6,5 @@ authors = ["Mulham <mulhamna@gmail.com>"]
 description = "Jira MCP wrapper for Zed — uses jirac-mcp releases from jira-commands for issue browsing, JQL, transitions, creation, and more via the Agent Panel."
 repository = "https://github.com/mulhamna/jirac-ext"
 
-[context_servers.jira]
+[context_servers.jirac]
 name = "Jira"
