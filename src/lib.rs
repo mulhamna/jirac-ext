@@ -91,7 +91,10 @@ fn ensure_binary() -> zed::Result<String> {
 }
 
 fn mcp_release_tag() -> String {
-    format!("jira-mcp-v{}", include_str!("../jira-mcp-version.txt").trim())
+    format!(
+        "jira-mcp-v{}",
+        include_str!("../jira-mcp-version.txt").trim()
+    )
 }
 
 fn asset_name_for_platform() -> zed::Result<&'static str> {
